@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مَدار — نقطة بيع لمحل وصيدلية</title>
+<meta name="description" content="نقطة بيع تجريبي يعمل بالكامل: عملاء وأعمال، عرض سعر يتحول لفاتورة، مدفوعات مسجلة على الفاتورة، مصروفات، ولوحة تقول لك المستحق والمحصل. عربي وإنجليزي، موبايل أولًا.">
+<link rel="canonical" href="https://madar-pos.pages.dev/">
+<meta name="theme-color" content="#312e81">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مَدار">
+<meta property="og:title" content="مَدار — نقطة بيع">
+<meta property="og:description" content="بحث وباركود، سلة، دفع كاش أو فيزا، وتقفيلة يومية بتقرير مطبوع.">
+<meta property="og:url" content="https://madar-pos.pages.dev/">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="demo-bar" id="demoBar"></div>
+<header class="top">
+  <a class="brand" href="#/pos">
+    <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="5"/><path d="M10 3v6M22 3v6M4 13h24"/><path d="M11 20h4M17 20h4M11 24h4"/></svg>
+    <span><b id="brandName">مَدار</b><small id="brandSub">نقطة بيع</small></span>
+  </a>
+  <div class="top-actions">
+    <span class="co-name" id="coName"></span>
+    <button class="lang" type="button" id="langBtn" aria-label="switch language">EN</button>
+  </div>
+</header>
+<div class="shell">
+  <nav class="side" id="side" aria-label="main"></nav>
+  <main id="app" tabindex="-1"></main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="main"></nav>
+<div class="modal" id="modal" hidden><div class="modal-card" id="modalCard"></div></div>
+<div class="toast" id="toast" hidden></div>
+<script src="/data.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
