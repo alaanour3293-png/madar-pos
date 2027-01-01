@@ -1,43 +1,25 @@
-<div dir="rtl">
+# Madar Pos
 
-# مَدار — نقطة بيع لمحل وصيدلية
+نقطة بيع لمحل وصيدلية: بحث وباركود، سلة، كاش وفيزا، مخزون، وتقفيلة يومية بتقرير مطبوع. Arabic-first point of sale demo.
 
-**النسخة الحية:** https://madar-pos.pages.dev
+**Live:** https://madar-pos.pages.dev
 
-نقطة بيع تشتغل فعليًا في المتصفح: بحث بالاسم أو بالباركود، سلة، دفع كاش أو فيزا بالباقي، مخزون بيتخصم مع كل بيعة، وتقفيلة يومية بتقرير مطبوع.
+![screenshot](https://dr-alaa-portfolio.pages.dev/assets/shots/pos.png)
 
-## اللي بيشتغل فعلًا
+## Run it
 
-- **الكاشير:** خانة بحث بتفلتر الأصناف وانت بتكتب، وخانة باركود بتضيف الصنف على طول بمجرد ما تدوس Enter، وشبكة أصناف بأسعارها والمتاح منها. الصنف اللي خلص بيتقفل ومش بيتضاف.
-- **السلة:** زيادة ونقصان ومسح صنف، الإجمالي بيتحدث لحظيًا، ومش بتقدر تبيع أكتر من المخزون.
-- **الدفع:** كاش (بتحسب الباقي وتظهر رسالة لو المبلغ أقل من الإجمالي) أو فيزا. البيع بيتسجل برقم فاتورة، والمخزون بيتخصم، والسلة بتتفضى.
-- **الأصناف:** جدول بالأسعار والتكلفة والمخزون، والأصناف اللي قربت تخلص بارزة بالأحمر مع صندوق تنبيه فوق، وزرار «صنف جديد».
-- **التقفيلة:** مبيعات اليوم، إجمالي الكاش والفيزا، الكاش المتوقع في الدرج، أكثر الأصناف بيعًا، وقايمة الفواتير.
-- **تقرير التقفيلة المطبوع:** A4 فيه اسم المحل والتاريخ، جدول الفواتير بالوقت والطريقة والإجمالي، إجماليات الكاش والفيزا، والأصناف اللي محتاجة طلب.
+```bash
+# static project
+git clone https://github.com/alaanour3293-png/madar-pos
+cd madar-pos
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
-## إزاي تجرّبه في دقيقة
+## What it does not do
 
-1. من **الكاشير** اكتب «بنادول» أو امسح 6221001111111 في خانة الباركود.
-2. زوّد صنفين، دوس «كاش»، اكتب المبلغ اللي اتدفع، وشوف الباقي، وأكّد البيع.
-3. افتح **الأصناف** وشوف المخزون نقص.
-4. افتح **التقفيلة** ← «طباعة تقرير التقفيلة» واطبع.
+This is a demo with sample data. There is no database, no login and no payments; the data resets when you reload.
 
-## التفاصيل التقنية
+## Part of Madar
 
-- HTML وCSS وJavaScript عادي، بدون مكتبات وبدون خطوة بناء: `index.html`، `styles.css`، `data.js`، `app.js`.
-- عربي أولًا مع RTL كامل وزر إنجليزي بيقلب اللغة والاتجاه.
-- موبايل أولًا: شريط سفلي على الموبايل، وقائمة جانبية على الديسكتوب، والسلة جنب الأصناف على الشاشة الكبيرة.
-- البيانات في `localStorage` في المتصفح ده بس، بدون سيرفر وبدون تسجيل دخول، وفيه زر «رجّع البيانات التجريبية».
-- بيانات تجريبية: ١٠ أصناف بباركود وأسعار وتكلفة ومخزون (اثنين قربوا يخلصوا)، و٤ فواتير من النهاردة.
-
-## الترخيص
-
-نسخة عرض من مَدار. الكود ملك العميل بعد التسليم.
-
-</div>
-
----
-
-**Madar POS** — a working point-of-sale demo: search and barcode entry, cart, cash with change or card, stock that decrements on every sale, and a shift close with a printed A4 report. Arabic-first RTL with an English toggle, phone-first, no build step, data in `localStorage`.
-
-Live: https://madar-pos.pages.dev
+Madar builds Arabic-first business systems and sites. Start at https://dr-alaa-portfolio.pages.dev
